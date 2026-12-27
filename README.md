@@ -1,5 +1,8 @@
 # Robust SPR for ordinary coefficient boxes
 
+> [!NOTE]
+> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR) (private, access required).
+
 This Lean 4 project formalizes two results for ordinary independent coefficient boxes.
 
 - `SPR.N10.Direct.counterexample` gives B17a's explicit tenth-order rational
