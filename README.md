@@ -1,7 +1,7 @@
 # Robust SPR for ordinary coefficient boxes
 
 > [!NOTE]
-> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR) (private, access required).
+> Development and maintenance have moved to [RobustSPR](https://github.com/dgjszy/RobustSPR).
 
 This Lean 4 project formalizes two results for ordinary independent coefficient boxes.
 
